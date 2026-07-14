@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Geist:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", var(--font-sans);
+  --font-mono: "Geist", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #6b38d4;
+  --color-inverse-primary: #d0bcff;
+  --color-surface-variant: #dce2f7;
+  --color-inverse-surface: #293040;
+  --color-background: #f9f9ff;
+  --color-surface-container-low: #f1f3ff;
+  --color-on-primary-fixed-variant: #5516be;
+  --color-on-tertiary-container: #fffbff;
+  --color-surface-tint: #6d3bd7;
+  --color-tertiary-fixed-dim: #d2bbff;
+  --color-surface-container-highest: #dce2f7;
+  --color-on-tertiary-fixed: #25005a;
+  --color-on-tertiary-fixed-variant: #5a00c6;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary-fixed: #23005c;
+  --color-on-secondary-container: #524584;
+  --color-error-container: #ffdad6;
+  --color-surface: #f9f9ff;
+  --color-outline: #7b7486;
+  --color-on-primary-container: #fffbff;
+  --color-on-background: #141b2b;
+  --color-on-secondary-fixed: #1e0e4e;
+  --color-on-secondary: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary-container: #c6b7ff;
+  --color-primary-container: #8455ef;
+  --color-surface-bright: #f9f9ff;
+  --color-primary-fixed: #e9ddff;
+  --color-tertiary-container: #8a4cfc;
+  --color-on-error: #ffffff;
+  --color-on-surface-variant: #494454;
+  --color-on-error-container: #93000a;
+  --color-secondary-fixed: #e7deff;
+  --color-secondary-fixed-dim: #ccbeff;
+  --color-on-primary: #ffffff;
+  --color-surface-dim: #d3daef;
+  --color-surface-container: #e9edff;
+  --color-primary-fixed-dim: #d0bcff;
+  --color-tertiary-fixed: #eaddff;
+  --color-inverse-on-surface: #edf0ff;
+  --color-on-secondary-fixed-variant: #4a3d7c;
+  --color-tertiary: #712ae2;
+  --color-surface-container-high: #e1e8fd;
+  --color-outline-variant: #cbc3d7;
+  --color-error: #ba1a1a;
+  --color-on-surface: #141b2b;
+  --color-secondary: #625595;
+}
+
+@utility glass-card {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.08);
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, #6b38d4, #8a4cfc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility bg-accent-gradient {
+  background: linear-gradient(135deg, #6b38d4, #8a4cfc);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f9f9ff;
+  color: #141b2b;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
